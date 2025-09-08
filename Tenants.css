@@ -1,0 +1,63 @@
+/* Global layout */
+.container {
+  display: flex;
+  height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+.main-tenants {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+.form-tenants {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 150px;
+}
+
+.form-tenants input {
+  width: 300px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+.button-tenants-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 0;
+}
+
+button.add-t {
+  background-color: #32cd32;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 150px;
+}
+
+button.clear-t {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 150px;
+}
+
+.card-tenants {
+  width: 350px;
+  height: 450px;
+  border: 1px solid black;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.9);
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  margin-left: 120px;
+} 

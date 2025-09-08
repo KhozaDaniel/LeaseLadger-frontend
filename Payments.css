@@ -1,0 +1,67 @@
+.container {
+  display: flex;
+  height: 100vh;
+}
+
+/* Main Content */
+.main-content {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  padding: 40px;
+}
+
+/* Form Section */
+.form-section {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 150px;
+}
+
+.form-section input {
+  width: 320px;
+  padding: 10px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+
+/* Buttons */
+.button-group {
+  display: flex;
+  gap: 20px;
+  margin-top: 0;
+}
+
+button.add-p {
+  background-color: #32cd32;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 150px;
+}
+
+button.clear-p {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 10px 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  width: 150px;
+}
+
+/* Card */
+.card {
+  width: 350px;
+  height: 450px;
+  border: 1px solid black;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.9);
+  border-radius: 10px;
+  text-align: center;
+  padding: 15px;
+  margin-right: 120px;
+}
+

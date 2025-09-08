@@ -1,0 +1,75 @@
+.dashboard-container {
+  display: flex;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 150px;
+  background-color: #4aa4a4;
+  color: white;
+  padding: 20px;
+  display: flex;
+  justify-content: center;    
+  align-items: center;
+}
+
+.sidebar ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;     
+  gap: 0px; 
+}
+
+.sidebar ul li {
+  cursor: pointer;
+  font-weight: bold;
+  padding: 10px;
+}
+
+.sidebar li:hover {
+  background-color: #358a95;
+  border-radius: 2px;
+}
+
+/* Main content */
+.main-dash {
+  flex: 1;
+  display: grid;
+  grid-template-columns:2fr 2fr;
+  gap: 20px;
+  padding: 20px;
+  min-height: 100px; 
+}
+
+/* Dash-Cards */
+.dash-card {
+  background: white;
+  border-radius: 15px;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+
+.tenants-card {
+  min-height: 300px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.payment-card {
+  box-shadow: 0 4px 8px rgba(23, 255, 2, 0.5);
+  min-height: 150px;
+}
+
+.outstanding-card {
+  box-shadow: 0 4px 8px rgb(255, 0, 0);
+  min-height: 150px;
+}
+
+.right-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
